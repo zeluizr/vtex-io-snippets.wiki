@@ -33,7 +33,19 @@ editando**:
 
 ## El flujo de un cambio
 
-1. Rama desde `main`.
+La guía operativa vive ahora en el repositorio, en
+[`CONTRIBUTING.md`](https://github.com/zeluizr/vtex-io-snippets/blob/main/CONTRIBUTING.md).
+Esta página queda para el detalle.
+
+**Tres ramas de larga vida y una sola dirección:** `dev` integra, `qa` valida y `main` es
+producción.
+
+```
+rama de trabajo  ->  dev  ->  qa  ->  main
+```
+
+1. Rama **desde `dev`**, y el PR **va contra `dev`**. Nunca commits directos en `main`,
+   nunca un PR apuntando a `qa` o a `main`.
 2. La lógica testable va a `lib/`; el provider o comando se registra en `activate()` con
    `context.subscriptions.push(...)`.
 3. Si tocaste algo generado, **corre el generador**, no edites la salida. Ver
@@ -56,8 +68,9 @@ docs(readme): rotula los badges y detalla las fuentes de data/
 
 `.github/workflows/test.yml` regenera el esquema y los snippets y **falla si lo commiteado no
 es exactamente lo que produce el script**. Para los iconos, el mismo control son
-`npm run icons:check` y `npm run product:check`, que hoy se corren en local. Córrelos antes
-de abrir el PR.
+`npm run icons:check` y `npm run product:check`, y desde la 4.2.0 **también corren en la
+CI**, con las dependencias de desarrollo instaladas. Córrelos igual antes de abrir el PR:
+salen en segundos y te ahorran la vuelta.
 
 ## Los tres avisos que valen un PR entero
 
