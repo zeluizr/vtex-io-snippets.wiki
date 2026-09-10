@@ -1,0 +1,1 @@
+[Marketplace](https://marketplace.visualstudio.com/items?itemName=commenteme.vtex-io-intellisense) · [Repositorio](https://github.com/zeluizr/vtex-io-snippets) · [Issues](https://github.com/zeluizr/vtex-io-snippets/issues) · [MIT](https://github.com/zeluizr/vtex-io-snippets/blob/main/LICENSE)
