@@ -6,7 +6,7 @@ para quien necesita instalar sin conexión al Marketplace.
 
 ## Desde VS Code
 
-Busca **«inmmerce for VTEX»** en la vista de extensiones, o instálala desde Quick Open
+Busca **«VTEXIO Snippets by commente.me»** en la vista de extensiones, o instálala desde Quick Open
 (`Cmd/Ctrl + P`):
 
 ```

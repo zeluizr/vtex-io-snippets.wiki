@@ -1,4 +1,4 @@
-# inmmerce for VTEX
+# VTEXIO Snippets by commente.me
 
 **Tema, iconos, snippets e IntelliSense para quien construye en VTEX.**
 

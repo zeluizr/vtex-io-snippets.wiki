@@ -1,4 +1,4 @@
-**[inmmerce for VTEX](Home)**
+**[VTEXIO Snippets by commente.me](Home)**
 
 _Uso_
 
