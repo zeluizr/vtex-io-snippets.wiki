@@ -25,7 +25,7 @@ Descarga el `.vsix` de la
 [Release](https://github.com/zeluizr/vtex-io-snippets/releases) que quieras y:
 
 ```bash
-code --install-extension vtex-io-intellisense-4.0.0.vsix
+code --install-extension vtex-io-intellisense-4.1.0.vsix
 ```
 
 ## Requisitos

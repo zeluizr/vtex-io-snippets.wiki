@@ -22,8 +22,8 @@ npm run icons:check
 npm run product:check
 
 # 2. la tag, después
-git tag v4.0.0
-git push origin v4.0.0
+git tag v4.1.0
+git push origin v4.1.0
 ```
 
 ## El PAT, y la trampa que cuesta tres corridas de CI
@@ -45,6 +45,17 @@ Valida el token **antes** de guardarlo como secret:
 npx @vscode/vsce verify-pat commenteme
 ```
 
+**El PAT caduca solo, y el síntoma es el mismo `TF400813`.** Azure DevOps le pone fecha de
+vencimiento a todo token, así que un secret que funcionaba deja de funcionar sin que nadie
+toque nada. Pasó el 2026-09-10 con la tag `v4.1.0`: el código estaba bien, el empaquetado
+salió bien y el publish murió ahí. No hace falta borrar ni rehacer la tag; se guarda el token
+nuevo y se repite la misma corrida:
+
+```bash
+gh secret set VSCE_PAT
+gh run rerun <id de la corrida que fallo>
+```
+
 Un aviso al guardarlo: cuidado con `pbpaste | gh secret set`. Si copias el propio comando
 desde una conversación, sobrescribes el token en el portapapeles y grabas basura en el secret
 sin ningún error.
@@ -55,7 +66,7 @@ Salta la CI y el secret:
 
 ```bash
 npx @vscode/vsce login commenteme          # prompt oculto
-npx @vscode/vsce publish --packagePath ./vtex-io-intellisense-4.0.0.vsix
+npx @vscode/vsce publish --packagePath ./vtex-io-intellisense-4.1.0.vsix
 ```
 
 Empaquetar sin publicar:
